@@ -20,6 +20,8 @@ size_categories:
 
 # MealPrepFinder Open Data & True Cost MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tommyturbotech-mealprepfinder-open-data-616184fb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tommyturbotech-mealprepfinder-open-data-616184fb)
+
 Open CC BY 4.0 US meal delivery True Cost dataset and free, read-only Remote Model Context Protocol (MCP) server covering 649 active listings (587 food services and 62 meal planning apps), 25 verified All-in public (D3) brands, and 470 local meal prep kitchens from [MealPrepFinder](https://mealprepfinder.com/).
 
 Refreshed from the live public feeds on [mealprepfinder.com](https://mealprepfinder.com/mcp/); this snapshot describes the files published on **2026-12-27** (prices last checked **2026-12-21**).
