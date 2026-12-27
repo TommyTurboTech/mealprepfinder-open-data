@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mealprepfinder/true-cost",
+  "title": "MealPrepFinder True Cost MCP",
+  "description": "Verified all-in US meal delivery pricing (shipping and mandatory fees included), True Cost Index medians, cook-vs-buy math, and meal planning apps from MealPrepFinder.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mealprepfinder.com/mcp/",
+  "repository": {
+    "url": "https://github.com/TommyTurboTech/mealprepfinder-open-data",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mealprepfinder.com/mcp"
+    }
+  ]
+}

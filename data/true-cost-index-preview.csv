@@ -1,0 +1,537 @@
+edition,as_of,segment,slug,name,status,true_cost_usd,reference_plan,person_meals,people,zip,checked_date,pickup,in_median,status_source_url,spec_version
+preview,2026-12-27,prepared,ambrosia-meals,Ambrosia Meals,Plan prices public,,,,,10001,2026-11-26,no,no,https://www.ambrosiameals.com/how-it-works,1.0
+preview,2026-12-27,prepared,bistromd,BistroMD,Plan prices public,,,,,10001,2026-12-20,no,no,https://www.bistromd.com/policies/terms-of-service,1.0
+preview,2026-12-27,prepared,chiyo,Chiyo,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,prepared,clean-eatz,Clean Eatz,All-in public,9.50,"Hall of Fame Meal Plan, 10 meals",10,1,10001,2026-12-26,no,yes,https://www.cleaneatzkitchen.com/pages/faq,1.0
+preview,2026-12-27,prepared,cookunity,CookUnity,Plan prices public,,,,,10001,2026-12-20,no,no,https://www.cookunity.com/hg/subscription/en-us/plan-select,1.0
+preview,2026-12-27,prepared,daily-harvest,Daily Harvest,Plan prices public,,,,,,2026-12-20,no,no,https://daily-harvest.com/collections/harvest-bowls,1.0
+preview,2026-12-27,prepared,eat-clean-bro,Eat Clean Bro,Plan prices public,,,,,10001,2026-11-26,no,no,https://eatcleanbro.com/policies/shipping-policy,1.0
+preview,2026-12-27,prepared,eat-clean-to-go,Eat Clean To Go,All-in public,12.99,10 meals,10,1,10001,2026-12-16,no,yes,https://eatcleantogo.com/checkout,1.0
+preview,2026-12-27,prepared,epicured,Epicured,All-in public,11.11,,9,1,10001,2026-12-16,no,yes,https://epicured.com/checkouts/,1.0
+preview,2026-12-27,prepared,factor,Factor,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,prepared,flexpro-meals,FlexPro Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,prepared,forkful,Forkful,All-in public,12.99,10 meals,10,1,10001,2026-12-16,no,yes,https://forkfulmeals.com/checkout,1.0
+preview,2026-12-27,prepared,fresh-meal-plan,Fresh Meal Plan,Plan prices public,,,,,,2026-12-20,no,no,https://freshmealplan.com/checkout,1.0
+preview,2026-12-27,prepared,fuel-meals,Fuel Meals,All-in public,15.20,,10,1,10001,2026-12-16,no,yes,https://www.fuelmeals.com/funnel/get-started?plan=BestSellers&quantity=10,1.0
+preview,2026-12-27,prepared,gardencup,Gardencup,Plan prices public,,,,,10001,2026-11-26,no,no,https://gardencup.com/products/caesar-chicken,1.0
+preview,2026-12-27,prepared,homestyle-direct,Homestyle Direct,Plan prices public,,,,,10001,2026-12-20,no,no,https://www.homestyledirect.com/checkout/,1.0
+preview,2026-12-27,prepared,hummus-fit,Hummus Fit,Plan prices public,,,,,,2026-11-26,no,no,https://myhummusfit.com/policies/shipping-policy,1.0
+preview,2026-12-27,prepared,ice-age-meals,Ice Age Meals,All-in public,21.82,,12,1,10001,2026-12-16,no,yes,https://geticeagemeals.com/checkouts/,1.0
+preview,2026-12-27,prepared,icon-meals,ICON Meals,Plan prices public,,,,,10001,2026-11-26,no,no,https://iconmeals.com/apps/help-center,1.0
+preview,2026-12-27,prepared,jenny-craig,Jenny Craig,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,prepared,kosher-box,KosherBox,From-price only,,,,,,2026-12-01,no,no,https://kosher-box.com/products/shabbat-box,1.0
+preview,2026-12-27,prepared,little-spoon,Little Spoon,From-price only,,,,,,2026-11-26,no,no,https://www.littlespoon.com/products/plates,1.0
+preview,2026-12-27,prepared,liv-nutrition,LIV Nutrition,All-in public,18.49,,10,1,10001,2026-12-16,no,yes,https://livnutrition.com/checkouts/,1.0
+preview,2026-12-27,prepared,magic-kitchen,Magic Kitchen,Plan prices public,,,,,,2026-11-26,no,no,https://www.magickitchen.com/faq.html,1.0
+preview,2026-12-27,prepared,mealpro,MealPro,Plan prices public,,,,,10001,2026-11-26,no,no,https://www.mealpro.net/faq/,1.0
+preview,2026-12-27,prepared,megafit-meals,MegaFit Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,prepared,metabolic-meals,Metabolic Meals,All-in public,14.99,,10,1,10001,2026-12-16,no,yes,https://order.mymetabolicmeals.com/checkout,1.0
+preview,2026-12-27,prepared,methodology,Methodology,All-in public,36.00,,10,1,10001,2026-12-17,no,yes,https://www.gomethodology.com/faq,1.0
+preview,2026-12-27,prepared,mighty-meals,MightyMeals,All-in public,14.49,,10,1,10001,2026-12-16,no,yes,https://mightymeals.com/checkout/?s=NY,1.0
+preview,2026-12-27,prepared,modifyhealth,ModifyHealth,All-in public,13.45,,10,1,10001,2026-12-17,no,yes,https://modifyhealth.com/pages/mediterranean-diet-plan,1.0
+preview,2026-12-27,prepared,moms-meals,Mom's Meals,From-price only,,,,,,2026-11-25,no,no,https://www.momsmeals.com/faqs/,1.0
+preview,2026-12-27,prepared,mosaic-foods,Mosaic Foods,All-in public,11.99,"Veggie bowls, 12 meals",12,1,10001,2026-12-20,no,yes,https://www.mosaicfoods.com/pages/subscription-flow/?zip_code=10001&email_required=false&step=4,1.0
+preview,2026-12-27,prepared,nurture-life,Nurture Life,Plan prices public,,,,,,2026-11-26,no,no,https://www.nurturelife.com/how-it-works/,1.0
+preview,2026-12-27,prepared,nutrisystem,Nutrisystem,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,prepared,nutrition-solutions,Nutrition Solutions,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,prepared,nutre,Nutré,All-in public,14.99,"10–14 meals weekly, 10 meals",10,1,10001,2026-12-16,no,yes,https://www.gonutre.com/checkout/,1.0
+preview,2026-12-27,prepared,sakara,Sakara Life,From-price only,,,,,,2026-12-20,no,no,https://www.sakara.com/nutrition/signature-nutrition-program,1.0
+preview,2026-12-27,prepared,snap-kitchen,Snap Kitchen,Plan prices public,,,,,10001,2026-11-26,no,no,https://www.snapkitchen.com/menu#zip-10001,1.0
+preview,2026-12-27,prepared,splendid-spoon,Splendid Spoon,All-in public,13.49,"Noodles and dishes, 12 meals",12,1,10001,2026-12-20,no,yes,https://splendidspoon.com/pages/subscription-flow/?zip_code=10001&email_required=false&step=4,1.0
+preview,2026-12-27,prepared,spoonful-of-comfort,Spoonful of Comfort,Not yet priced,,,,,,2026-12-01,no,no,https://www.spoonfulofcomfort.com/collections/soup-packages,1.0
+preview,2026-12-27,prepared,sprinly,Sprinly,Plan prices public,,,,,,2026-12-20,no,no,https://www.sprinly.com/pages/email,1.0
+preview,2026-12-27,prepared,tempo,Tempo,All-in public,13.58,10 meals,10,1,10001,2026-12-17,no,yes,https://www.tempomeals.com/,1.0
+preview,2026-12-27,prepared,territory-foods,Territory Foods,All-in public,17.79,,10,1,10001,2026-12-09,no,yes,https://www.territoryfoods.com/checkout,1.0
+preview,2026-12-27,prepared,the-cumin-club,The Cumin Club,All-in public,7.99,,10,1,10001,2026-12-16,no,yes,https://www.thecuminclub.com/checkouts/,1.0
+preview,2026-12-27,prepared,the-good-kitchen,The Good Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,prepared,thistle,Thistle,From-price only,,,,,,2026-12-20,no,no,https://www.thistle.co/,1.0
+preview,2026-12-27,prepared,tiny-organics,Tiny Organics,Plan prices public,,,,,,2026-11-26,no,no,https://www.tinyorganics.com/pages/build-your-pack,1.0
+preview,2026-12-27,prepared,top-chef-meals,Top Chef Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,prepared,tovala,Tovala,Not yet priced,,,,,,2026-11-26,no,no,https://www.tovala.com/faq,1.0
+preview,2026-12-27,prepared,trifecta,Trifecta Nutrition,All-in public,16.79,10 meals,10,1,10001,2026-12-17,no,yes,https://www.trifectanutrition.com/select-a-plan,1.0
+preview,2026-12-27,prepared,veestro,Veestro,All-in public,16.74,,10,1,10001,2026-12-16,no,yes,https://meals.veestro.com/checkout,1.0
+preview,2026-12-27,prepared,what-a-crock-meals,What a Crock Meals,All-in public,15.49,,10,1,10001,2026-12-17,no,yes,https://www.whatacrockmeals.com/checkouts/,1.0
+preview,2026-12-27,kits,a-good-friend,A Good Friend,All-in public,25.62,,6,2,10001,2026-12-16,no,yes,https://agoodfriend.co/checkouts/cn/hWNKMasu066RLpqeQd7ktjso/en-us,1.0
+preview,2026-12-27,kits,blue-apron,Blue Apron,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,kits,dinnerly,Dinnerly,All-in public,11.99,,6,2,10001,2026-12-16,no,yes,https://dinnerly.com/select-plan,1.0
+preview,2026-12-27,kits,everyplate,EveryPlate,From-price only,,,,,,2026-12-20,no,no,https://www.everyplate.com/about/faq?categoryId=US-everyplate-FAQs_AboutEveryPlate,1.0
+preview,2026-12-27,kits,freshdirect-meal-kits,FreshDirect Meal Kits,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,kits,gobble,Gobble,Price not public,,,,,,2026-12-20,no,no,https://app.gobble.com/signup/registrations/new,1.0
+preview,2026-12-27,kits,green-chef,Green Chef,All-in public,15.16,,6,2,10001,2026-12-16,no,yes,https://www.greenchef.com/plans,1.0
+preview,2026-12-27,kits,hellofresh,HelloFresh,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,kits,home-chef,Home Chef,From-price only,,,,,,2026-12-20,no,no,https://www.homechef.com/,1.0
+preview,2026-12-27,kits,hungryroot,Hungryroot,From-price only,,,,,,2026-12-20,no,no,https://www.hungryroot.com/questions/,1.0
+preview,2026-12-27,kits,jchef,JChef,All-in public,21.61,"2-person plan, 3 meals",6,2,10001,2026-12-20,no,yes,https://jchef.com/pages/meal-kit-plans#delivery,1.0
+preview,2026-12-27,kits,marley-spoon,Marley Spoon,All-in public,15.66,,6,2,10001,2026-12-16,no,yes,https://marleyspoon.com/select-plan,1.0
+preview,2026-12-27,kits,purple-carrot,Purple Carrot,From-price only,,,,,,2026-12-20,no,no,https://purplecarrot.zendesk.com/hc/en-us/articles/360053066851-Plans-Pricing,1.0
+preview,2026-12-27,kits,sunbasket,Sunbasket,From-price only,,,,,,2026-12-20,no,no,https://sunbasket.com/faq/,1.0
+preview,2026-12-27,local,1-percent-fitness,1 Percent Fitness,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,360-fitness-meals,360 Fitness Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,702-prep,702 Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,abc-home-delivery,ABC Home Delivery (Abbey Bell),Price not public,,,,,,2026-11-26,no,no,https://www.abbeybell.com/shop/,1.0
+preview,2026-12-27,local,alab,Alab,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,alexanders-meals,Alexander's Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,alimento813,Alimento813,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,ambrosia-pdx,Ambrosia PDX,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,annies-home-delivery,Annie's Home Delivery,Plan prices public,,,,,,2026-11-26,no,no,https://annieshomedelivery.com/weekly-menu,1.0
+preview,2026-12-27,local,arch-and-sons,Arch & Sons,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,arya-bhavan-meal-plans,Arya Bhavan Vegan Meal Plans,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,atlanta-meal-prep,Atlanta Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,avant-delivery,Avant Delivery,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,avant-garden-atl,Avant-Garde'n ATL,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,b-fitness-702,B Fitness 702,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,bakers-best-at-home,Baker's Best @Home,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,barroluco,Barroluco,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,beans-and-sprout,Beans & Sprout,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,beast-village-meal-prep,Beast Village Meal Prep,Plan prices public,,,,,,2026-11-26,no,no,https://beastvillagemealprep.com/policies/shipping-policy,1.0
+preview,2026-12-27,local,beau-to-go,Beau to Go by Beau Catering,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,beehive-catering,Beehive Catering,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,bes-eatz,BES EATZ,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,better-meal-prep,Better Meal Prep (Better Gourmet Health Kitchen),Plan prices public,,,,,,2026-11-26,no,no,https://justeatbetter.com/meal-prep,1.0
+preview,2026-12-27,local,between-the-buns-gorilla-grub,Between The Buns (Gorilla Grub),Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,bibis-tiffin,Bibi's Tiffin,Plan prices public,,,,,,2026-11-26,no,no,https://meals.bibistiffinpa.com/,1.0
+preview,2026-12-27,local,billies-kitchen,Billie's Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,bobcatfuel,BobcatFuel,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,bonapita,BONAPITA,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,borderless-hospitality,Borderless Hospitality,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,brain-food-meal-prep,Brain Food Meal Prep,From-price only,,,,,,2026-11-26,no,no,https://brainfoodmealprep.com/,1.0
+preview,2026-12-27,local,butchers-bites,Butcher’s Bites,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,byt-nutrition,BYT Nutrition,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,caffetteria-modern-cafe,Caffetteria Modern Cafe + Marketplace,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,cait-will-cook,Cait Will Cook,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,carol-kit-healthy,Carol Kit Healthy,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,carolina-gourmet,Carolina Gourmet,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,carpool-caterer,Carpool Caterer,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,carter-prep,Carter Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,catered-fit,Catered Fit,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-alyssas-kitchen,Chef Alyssa's Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-beaus-klean-kitchen,Chef Beau's Klean Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-delivered,Chef Delivered,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-gordons-local-thyme-meal-preps,Chef Gordon's Local Thyme Meal Preps,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-meagans,Chef Meagan’s Food Truck and Catering,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-neals-healthy-meals,Chef Neal's Healthy Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-nina-meal-preps,Chef Nina Meal Preps,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-nourish,Chef Nourish,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-paige-pdx,Chef Paige PDX,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-qs-meal-prep,Chef Q's Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chef-wessbecker-dinner-is-served,Chef Wessbecker - Dinner is Served,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chefinho-gourmet,Chefinho Gourmet,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chefkas,ChefKas,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chefology,Chefology,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,cheftugo,cheftugo_atx,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,cheph,Cheph,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chez-nous,Chez Nous,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,chopped-up-meals,Chopped Up Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,christys-kitchen-nc,Christy’s Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,citrus-blue-healthy-foods,Citrus Blue Healthy Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,clandestine-kitchen,Clandestine Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,clc-meals,CLC Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,clean-eats-healthy-fit-kitchen,Clean Eats Healthy Fit Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,clean-eats-kitchen-chicago,Clean Eats Kitchen (Frato's),Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,clean-plate-meal-prep,Clean Plate Meal Prep,Plan prices public,,,,,,2026-11-26,no,no,https://cleanplatemealprep.com/,1.0
+preview,2026-12-27,local,clean-plates-detroit,Clean Plates Detroit,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,coalition-kitchen,Coalition Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,coast2coast-culinary,Coast2Coast Culinary,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,common-table,Common Table Full Fridge Club,Not yet priced,,,,,,2026-11-26,no,no,https://order.commontableny.com/,1.0
+preview,2026-12-27,local,cooking-around-town,Cooking Around Town,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,cooking-with-sharon,Cooking With Sharon,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,cookt,COOKT,Plan prices public,,,,,,2026-11-26,no,no,https://getcookt.com/pages/build-a-box,1.0
+preview,2026-12-27,local,core-nutrition-meals,Core Nutrition Meals,Plan prices public,,,,,,2026-11-26,no,no,https://corenutritionmeals.com/,1.0
+preview,2026-12-27,local,coreys-kitchen-corner,Corey's Kitchen Corner,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,coronatos-clean-cuisine,Coronato's Clean Cuisine,Plan prices public,,,,,,2026-11-26,no,no,https://www.coronatoscleancuisine.com/order,1.0
+preview,2026-12-27,local,crown-meal-prep,Crown Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,cura-kitchen,Cura Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,dank-bowls,Dank Bowls,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,daylish,Daylish,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,dd-meal-prep,DD Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,deeply-nourished-sd,Deeply Nourished,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,delicious-kinship,Delicious Kinship,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,dime-diners-club,Dime Diners Club,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,dinner-belle-nashville,Dinner Belle Nashville,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,dinner-crafts,Dinner Crafts,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,dinners-at-your-door,Dinners At Your Door,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,dish-to-door,Dish to Door by Donovan’s Dish,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,djs-meal-prep,DJ's Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,don-carne,Don Carne,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,down-to-earth-cuisine,Down to Earth Cuisine,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,down-to-earth-healthy-meals,Down to Earth Healthy Meals,Plan prices public,,,,,,2026-11-26,no,no,https://www.downtoearthhealthymeals.com/online-ordering,1.0
+preview,2026-12-27,local,earnest-provisions,Earnest Provisions,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,eat-100-foods,Eat 100 Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,eat-better-meals,Eat Better Meals,Plan prices public,,,,,,2026-11-26,no,no,https://eatbettermeals.com/,1.0
+preview,2026-12-27,local,eat-clean-phx,Eat Clean Phx,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,eat-crush-meals,Eat Crush Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,eat-well-miami,Eat Well Miami,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,eatfit-24-7,EatFit 24/7,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,eatfitz,EatFitz,Plan prices public,,,,,,2026-11-26,no,no,https://eatfitz.com/menu,1.0
+preview,2026-12-27,local,eats-amore-honest-to-goodness,Eats Amore by Honest to Goodness,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,elevated-eats,Elevated Eats,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,elite-mino-kitchen,Elite Mino Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,elite-nutrition-fl,Elite Nutrition FL,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,emerald-city-fresh,Emerald City Fresh,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,empire-nutrition,Empire Nutrition,Plan prices public,,,,,,2026-11-26,no,no,https://empirenutrition.com/collections/all,1.0
+preview,2026-12-27,local,end-goal-meals,End Goal Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,entree-kitchen,Entree Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,essential-meals-2go,Essential Meals 2Go!,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,euphoric-solutions-and-development,Euphoric Solutions and Development,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,ez-eats-az,EZ Eats AZ,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,famfare-kitchen,Famfare Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,family-meal-box,Family Meal Box,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,farm-fresh-meals-sd,Farm Fresh Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,farm-to-fit,Farm to Fit,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,farm-to-fork-meals,Farm to Fork Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,feasting-with-the-fox,Feasting with the Fox,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,feel-good-meals-nc,Feel Good Meals NC,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,feltonfit-meal-prep,FeltonFit Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fierros-signature,Fierro's Signature,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fit-n-prep,Fit 'n Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fit-foodz-cafe,Fit Foodz Café,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fit-for-sure,Fit For Sure,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fit-fresh-and-bubbly,Fit Fresh & Bubbly,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fit-fresh-fast,Fit Fresh Fast,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fit-kitchen-meal-prep,Fit Kitchen Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fit-meals-4u,Fit Meals 4U,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fitchoice-foods,FitChoice Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fitex-meals,FitEx Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fitfood-meal-prep,FitFood Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fitfood-nj,FitFood NJ,Plan prices public,,,,,,2026-11-26,no,no,https://fitfoodnj.com/,1.0
+preview,2026-12-27,local,fitlife-foods,Fitlife Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fitrition-meals,Fitrition Meals,Plan prices public,,,,,,2026-11-26,no,no,https://fitritionmeals.com/pages/faq,1.0
+preview,2026-12-27,local,fittingly-delicious,Fittingly Delicious,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,flavors-by-stokes,Flavors by Stokes,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,flexed-foods,Flexed Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fnf-meals,FNF Meals,From-price only,,,,,,2026-11-26,no,no,https://fnfmeals.com/,1.0
+preview,2026-12-27,local,focused-gainz,Focused Gainz,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,food-and-family-kitchen,Food & Family,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,food-and-figure,Food & Figure,Price not public,,,,,,2026-11-26,no,no,https://foodandfigure.com/order,1.0
+preview,2026-12-27,local,food-made-fresh,Food Made Fresh,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,food-pedaler-kc,Food Pedaler KC,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,foodazon,Foodazon,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,foodie-fit,Foodie Fit,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fresh-and-green,Fresh & Green Meal Prep,Plan prices public,,,,,,2026-11-26,no,no,https://freshandgreenmealprep.com/collections/meal-plans,1.0
+preview,2026-12-27,local,fresh-leeks-kc,Fresh Leeks KC,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fresh-n-fit-cuisine,Fresh N Fit Cuisine,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fresh-southern-chef,Fresh Southern Chef,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,full-stoke-kitchen,Full Stoke Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,full-time-food,Full Time Food,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fuller-nutrifuel,Fuller Nutri-Fuel,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fuller-provisions,Fuller Provisions,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fulltime-meals,Fulltime Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,fusion-flavors-fl,Fusion Flavors,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,gainz-train,Gainz Train,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,garden-alchemy-kitchen,Garden Alchemy Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,gather-around-nutrition,Gather Around Nutrition,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,general-tsos-performance-meals,General Tso's Performance Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,get-rite-meals,Get Rite Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,go-smart-superfoods,Go Smart Superfoods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,golden-roots-kitchen,Golden Roots Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,golden-state-chef-co,Golden State Chef Co.,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,green-fork-and-straw,Green Fork & Straw,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,grounded,Grounded,Price not public,,,,,,2026-11-26,no,no,https://www.groundedculinary.com/delivery,1.0
+preview,2026-12-27,local,hagou,Hagou,Plan prices public,,,,,,2026-11-26,no,no,https://hagou.goprep.com/customer/menu,1.0
+preview,2026-12-27,local,hancocks-meal-prep,Hancock's Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,harvest-kitchen-ann-arbor,Harvest Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,hatch-and-harvest,Hatch + Harvest,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,health-pack-meals,Health Pack Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,health-rush,Health Rush,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,healthy-chef-steph,Healthy Chef Steph,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,healthy-course-meals,Healthy Course Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,healthy-for-life-meals,Healthy For Life Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,healthy-fresh-meals,Healthy Fresh Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,healthy-meals-direct,Healthy Meals Direct,Plan prices public,,,,,,2026-11-26,no,no,https://healthymealsdirect.com/policies/shipping-policy,1.0
+preview,2026-12-27,local,healthy-meals-inc,"Healthy Meals, Inc.",Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,healthy-nation-catering,Healthy Nation,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,helpful-foodie,Helpful Foodie,From-price only,,,,,,2026-11-26,no,no,https://www.helpfulfoodie.com/,1.0
+preview,2026-12-27,local,himma-meals,Himma Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,hoem-kitchen,HOEM Kitchen,Plan prices public,,,,,,2026-11-26,no,no,https://www.hoemkitchen.com/online-ordering,1.0
+preview,2026-12-27,local,home-appetit,Home Appétit,From-price only,,,,,,2026-11-26,no,no,https://order.homeappetitphilly.com/gift-cards,1.0
+preview,2026-12-27,local,homecookvibe,HomeCookVibe,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,hudson-meal-co,Hudson Meal Co,Plan prices public,,,,,,2026-11-26,no,no,https://hudsonmealco.com/pages/how-it-works,1.0
+preview,2026-12-27,local,humble-kitchen,Humble Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,hungry-house,Hungry House,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,ideal-nutrition,Ideal Nutrition,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,jacked-panda-prep-to-go,Jacked Panda Prep to Go,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,jennies-kitchen,Jennie’s Kitchen,From-price only,,,,,,2026-11-26,no,no,https://www.jennieskitchennyc.com/portions,1.0
+preview,2026-12-27,local,jessie-and-laurent,Jessie & Laurent,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,jet-fuel-meals,Jet Fuel Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,jigis-choice,Jigi's Choice,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,jos-to-gos,Jo's To Go's,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,jollof-social,Jollof Social,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,joona-kitchen,Joona Kitchen,From-price only,,,,,,2026-11-26,no,no,https://www.joonakitchen.com/postpartum,1.0
+preview,2026-12-27,local,jujus-kitchen,Juju's Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,jus-pour,Jus' Pour,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,just-be-kitchen,Just BE Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,just-one-more-bite-nc,Just One More Bite,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,karis-kitchen,Kari's Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,kathys-kitchen-centerville,Kathy's Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,katies-kitchen,Katie’s Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,keeneys-kitchen-columbus,Keeney's Kitchen Columbus,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,kennardos-kitchen,Kennardo's Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,kinetik-meals,Kinetik Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,kitch-meals,KITCH Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,kitchen-doula,Kitchen Doula,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,kravee-meal-prep,Kravee Meal Prep & Catering,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,la-cuisine-chicago,La Cuisine Personal Chef Service,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,la-prep-club,LA Prep Club,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,lean-kitchen-co-mckinney,Lean Kitchen Co (McKinney),Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,legacy-nutrition,Legacy Nutrition,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,lenoras-table,Lenora's Table,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,lentsch-culinary-services,Lentsch Culinary Services,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,let-us-cook,Let Us Cook,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,lets-dish,Let's Dish!,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,lets-graze-utah,Let's Graze Utah,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,lifestyle-meals,Lifestyle Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,livewell-nutrition-meals,Livewell Nutrition Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,local-foodz,LoCal Foodz,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,local-rhoots,Local Rhoots,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,locanut,Locanut,From-price only,,,,,,2026-11-26,no,no,https://locanut.com/pages/meal-plans,1.0
+preview,2026-12-27,local,loveat-for-you,LovEat For You,Plan prices public,,,,,,2026-11-26,no,no,https://www.loveatforyou.com/faq,1.0
+preview,2026-12-27,local,lpm-kitchen,LPM Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,lucky-lime,Lucky Lime,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,lukes-soups,Luke's Soups,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,lunafit-fresh,LunaFit Fresh,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,luxe-and-lemons,luxe + lemons,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,lytebite-chandler,LyteBite Chandler,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,macro-made-meals,Macro Made Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,macro-meal-prep-sd,Macro Meal Prep San Diego,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,macro-plate-utah,Macro Plate Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mad-fresh-kitchen,Mad Fresh Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,maddox-lane,Maddox Lane,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mademeals,Mademeals,From-price only,,,,,,2026-11-26,no,no,https://www.mademeals.co/menu,1.0
+preview,2026-12-27,local,madison-and-rayne,Madison & Rayne,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,magnolia-prep,Magnolia Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mandys-kitchen-denver,Mandy's Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mandys-meals,Mandy's Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,maple-meal-prep,Maple Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mason-jar-meals-pdx,Mason Jar Meals PDX,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,maven-meals,Maven Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mb-smart-meals,MB Smart Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,meal-dealers,Meal Dealers,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,meal-joy,Meal JOY,From-price only,,,,,,2026-11-26,no,no,https://order.mealjoyfoods.com/mealsbyunit,1.0
+preview,2026-12-27,local,meal-ninja,Meal Ninja,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,meal-plan-4-me,Meal Plan 4 Me,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,meal-prep-kingz,Meal Prep Kingz,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,meal-prep-sunday-service,Meal Prep Sunday,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mealcraft,Mealcraft,Price not public,,,,,,2026-11-26,no,no,https://mealcraft.nyc/,1.0
+preview,2026-12-27,local,meals-by-chante,Meals by Chanté,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,meals-by-lena,Meals by Lena,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,meals-by-melissa,Meals By Melissa,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,meals-direct-nj,Meals Direct NJ,Not sold at a public price,,,,,,2026-11-27,no,no,https://mealsdirectnj.com/,1.0
+preview,2026-12-27,local,meals-to-go-by-toh-bae-yah,Meals To Go by Toh Bae Yah,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,meez-market-and-catering,Meez Market & Catering,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,megs-meals-houston,Meg's Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,melogold-kitchen,Melogold Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mi-meals,MI Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,miami-fit-box,Miami Fit Box,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mian-g-tiffin-service,Mian G Tiffin Service,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,michaelas-meals,Michaela's Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,milky-oat,Milky Oat,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,milly-home,Milly Home (Milly Market),Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mind-over-matter-meals,Mind Over Matter Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mindful-meals-austin,Mindful Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,miroh,Miroh,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,morgans-mindful-meals,Morgan's Mindful Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mostly-from-scratch,Mostly from Scratch,Plan prices public,,,,,,2026-11-26,no,no,https://mostlyfromscratchmeals.com/,1.0
+preview,2026-12-27,local,motherland-gourmet,Motherland Gourmet,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,motivate-meal-prep,Motivate Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mountain-wellness-kitchen,Mountain Wellness Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,mr-meal-orlando,Mr. Meal Orlando,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,munch,Munch,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,munchable-meal-prep,Munchable Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,muscle-cell,Muscle Cell,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,my-chef-meal-prep,My Chef Meal Prep,From-price only,,,,,,2026-11-26,no,no,https://mychefmealprep.com/order/#entrees,1.0
+preview,2026-12-27,local,my-fit-delish,My Fit Delish,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,my-fit-foods,My Fit Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,my-fit-foods-dallas,My Fit Foods (Dallas Mockingbird),Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,my-healthy-penguin,My Healthy Penguin,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,my99protein,my99protein,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,naturally-good-and-green,Naturally Good and Green,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,natures-plate,Nature's Plate,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,natures-purpose-meal-prep,Nature's Purpose Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,nayebaris-catering,NayeBari's Catering,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,new-life-meals,New Life Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,next-step-meal-prep,Next Step Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,ngon-ngon-meals,Ngon Ngon Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,nj-gourmet,NJ Gourmet,Plan prices public,,,,,,2026-11-26,no,no,https://mynjgourmet.com/pages/faqs,1.0
+preview,2026-12-27,local,no-more-sad-salads,No More Sad Salads,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,noble-meals,Noble Meals,Plan prices public,,,,,,2026-11-26,no,no,https://noble-meals.com/faqs/,1.0
+preview,2026-12-27,local,northern-nola,Northern Nola,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,northline-kitchen,Northline Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,nourish-denver,Nourish,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,nourish-to-heal,Nourish to Heal,Plan prices public,,,,,,2026-11-26,no,no,https://nourishtoheal.com/pages/nourish-to-heal-delivery-zones,1.0
+preview,2026-12-27,local,nu-table,Nu-Table,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,nutrifit,NutriFit,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,nutrixo,Nutrixo,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,occasions-by-m,Occasions By M,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,olive-branch-kitchen-co,Olive Branch Kitchen Co.,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,optimize-meals,Optimize Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,optimo-meals,Optimo Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,organic-oren,Organic Oren,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,paleoworks,PaleoWorks,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,parkside-meal-prep,Parkside Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,pcmeals,PCMeals,Plan prices public,,,,,,2026-11-26,no,no,https://pcmeals.com/pages/faq-1,1.0
+preview,2026-12-27,local,pdx-meal-prep,PDX Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,peeps-and-eats,Peeps & Eats,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,pelican-meals,Pelican Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,perfectly-prepped-fl,Perfectly Prepped,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,performance-provisions,Performance Provisions,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,plant-pure-lifestyle,Plant Pure Lifestyle,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,platr-meals,Platr Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,plentiful-kitchen,Plentiful Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,pointes-pantry,Pointe's Pantry,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,praevo-meals,Praevo Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,prep-club-and-company,Prep Club & Company,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,prepped-palate,Prepped Palate,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,prept-meals,Prept Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,prepxperformance,PrepXPerformance,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,primal-balance-nutrition,Primal Balance Nutrition,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,primealete-nutrition-shelby,Primealete Nutrition Shelby Township,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,prive-culinary,PRIVÉ Culinary,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,project-leannation-dfw,Project LeanNation (DFW),Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,pryme-meals,Pryme Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,pump-and-crunch,Pump & Crunch,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,pdc-meal-prep,Punch Drunk Chef Meal Prep (PDC),Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,pure-fit-meal-prep,Pure Fit Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,pure-meal-prep-sd,Pure Meal Prep SD,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,pure-vibrancy,Pure Vibrancy,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,purple-frog-meal-prep,Purple Frog Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,quality-life-nutrition,Quality Life Nutrition,Price not public,,,,,,2026-11-26,no,no,https://www.qualitylifenutrition.com/menu,1.0
+preview,2026-12-27,local,queen-ro-to-go,Queen Ro To Go,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,radiant-health-kitchen,Radiant Health Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,ready-rabbit,Ready Rabbit,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,rebekahs-kitchen,Rebekah's Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,red-dot-meal-prep,Red Dot Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,red-lotus-meal-prep,Red Lotus Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,redefine-meals,Redefine Meals,Plan prices public,,,,,,2026-11-26,no,no,https://www.redefinemeals.com/faq,1.0
+preview,2026-12-27,local,redstart-foods,Redstart Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,reful-co,REFUL CO,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,relish-prepared,Relish Prepared,Plan prices public,,,,,,2026-11-26,no,no,https://relishprepared.com/products/10-meal-plan,1.0
+preview,2026-12-27,local,rhias-meal-plans,Rhia's Meal Plans,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,righteous-bite,Righteous Bite,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,rocks-kitchen,Rock's Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,root-to-fruit,Root to Fruit,Plan prices public,,,,,,2026-11-26,no,no,https://www.roottofruitphl.com/order-vegan-meals,1.0
+preview,2026-12-27,local,rotifix,Rotifix,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,rowan-and-dough,Rowan & Dough,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,ruby-reds-vegan,Ruby Reds Vegan,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,rx-catering-dc,Rx Catering DC Metro,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,sabor-con-sazon-catering,Sabor con Sazón Catering,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,salala-stirs-the-pot,Salala Stirs the Pot,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,sapiens-kitchen,Sapiens Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,satiated-chicago,Satiated,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,scratch-culinary,Scratch Culinary,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,seasonal-dining,Seasonal Dining,Price not public,,,,,,2026-11-26,no,no,https://seasonaldining.com/fall-menu-week-1,1.0
+preview,2026-12-27,local,seattle-meal-prep,Seattle Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,seoul-bite,Seoul Bite,Plan prices public,,,,,,2026-11-26,no,no,https://seoulbite.food/collections/a-la-carte,1.0
+preview,2026-12-27,local,servings-direct,Servings Direct by Community Servings,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,shezen-fresh,SheZen Fresh,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,shore-fresh-meal-prep,Shore Fresh Meal Prep,Plan prices public,,,,,,2026-11-26,no,no,https://shorefreshmealprep.org/,1.0
+preview,2026-12-27,local,simple-clean-good,Simple Clean Good,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,simply-delicious,Simply Delicious,From-price only,,,,,,2026-11-26,no,no,https://www.simplydeliciousct.com/simplylocal,1.0
+preview,2026-12-27,local,skillatspice,SkillAtSpice,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,smells-like-home-cooking,Smells Like Home Cooking,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,smoketo-meal-prep,SmoKeto Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,snuggfitt-meal-prep,SnuggFitt Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,sofresh-meals,SOFresh Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,soul-cocina,Soul Cocina,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,soul-good-kitchen,Soul Good Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,souperstar-soups-and-stews,SouperStar Soups & Stews,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,southern-meal-prep,Southern Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,sparrow-kitchen,Sparrow Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,spartan-meal-preps,Spartan Meal Preps,Plan prices public,,,,,,2026-11-26,no,no,https://spartanmealpreps.com/collections/explore-the-spartan-menu,1.0
+preview,2026-12-27,local,spirited-food-co,Spirited Food Co.,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,sprezza,Sprezza,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,square-fare,Square Fare,From-price only,,,,,,2026-11-26,no,no,https://www.getsquarefare.com/this-weeks-menu,1.0
+preview,2026-12-27,local,squatch-meals,Squatch Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,squirrel-meals-pdx,Squirrel Meals PDX,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,stellas-kitchen,Stella's Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,stocked-by-three-owls,Stocked by Three Owls,Not yet priced,,,,,,2026-11-26,no,no,https://stockedbythreeowls.com/products/baked-cauliflower-mac-and-cheese-1,1.0
+preview,2026-12-27,local,storm-nutrition,Storm Nutrition,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,strong-arm-baking-company,Strong Arm Baking Company,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,strong-kitchen,Strong Kitchen,Plan prices public,,,,,,2026-11-26,no,no,https://thestrongkitchen.com/where-we-deliver,1.0
+preview,2026-12-27,local,sunday-spread,Sunday Spread,Plan prices public,,,,,,2026-11-26,no,no,https://sundayspread.nyc/,1.0
+preview,2026-12-27,local,sunfare,Sunfare,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,sungold-kitchen,Sungold Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,sunstenance,SUNstenance,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,superfit-nutrition,Superfit Nutrition,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,suppah-social,Suppah Social,From-price only,,,,,,2026-11-26,no,no,https://www.suppahsocial.com/meal-prep-boston,1.0
+preview,2026-12-27,local,supper-wholesome,Supper Wholesome,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,symple-foods,Symple Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,talo-organic,Talo Organic,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tandoco,tandoco,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tasteful-delights,Tasteful Delights,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tastes-of-bri,Tastes of Bri,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tastes-by-indy,TastesByIndy (TBI FIT),Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tasty-bites-212,Tasty Bites 212,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tbd-foods,TBD Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tc-farm-ready-to-eat-meals-club,TC Farm Ready to Eat Meals Club,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tessier-gourmet,Tessier Gourmet,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,thai-house-meals,Thai House Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-bar-fitness-nutrition,The Bar Fitness Nutrition,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-blossoming-kitchen,The Blossoming Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-color-of-fresh,The Color of Fresh,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-commissary-by-dickie-brennan,The Commissary by Dickie Brennan & Co.,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-convenient-feast,The Convenient Feast,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-cupboard-sf,The Cupboard,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-curry-creations,The Curry Creations,Plan prices public,,,,,,2026-11-26,no,no,https://thecurrycreations.com/,1.0
+preview,2026-12-27,local,the-daily-dish,The Daily Dish,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,cabbage-hill,The Farm at Cabbage Hill,Plan prices public,,,,,,2026-11-26,no,no,https://www.cabbagehill.org/meals-provisions,1.0
+preview,2026-12-27,local,the-floribbean-grill,The Floribbean Grill,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-franklin-butchery,The Franklin Butchery,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-french-table,The French Table,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-good-life-chef,The Good Life Chef,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-green-kitchen,The Green Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-greenhouse-chicago,The Greenhouse Chicago,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-halal-meal-prep,The Halal Meal Prep,Plan prices public,,,,,,2026-11-26,no,no,https://thehalalmealprep.com/pages/faqs,1.0
+preview,2026-12-27,local,handmade-chef-meal-prep-co,The Handmade Chef Meal Prep Co.,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-happiest-host,The Happiest Host,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-healthy-kitchen-miami,The Healthy Kitchen Miami,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-heavenly-vegan,The Heavenly Vegan,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-k2-life,The K2 Life,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-kitchen-by-cooking-with-que,The Kitchen by Cooking with Quē,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-lean-machine-sd,The Lean Machine Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-market-at-meadowbrook,The Market at Meadowbrook,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-meal-prep-co-sd,The Meal Prep Co.,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-meal-preps,The Meal Preps,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-meal-proz,The Meal Proz,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-minnesota-table,The Minnesota Table,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-nutrition-factory,The Nutrition Factory,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-scratch-house,The Scratch House,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-simple-chefs,The Simple Chefs,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-socal-vegan,The SoCal Vegan,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-vegan-taste,The Vegan Taste,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,the-wild-radish,The Wild Radish,Plan prices public,,,,,,2026-11-26,no,no,https://www.subbly.co/checkout/a3522ab7-8354-4ef2-9e36-e002d252ff26,1.0
+preview,2026-12-27,local,three-stone-hearth,Three Stone Hearth,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,thyme-saver-meals,Thyme Saver Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tiffinwala,Tiffinwala,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tinwings,Tinwings,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tip-of-your-tongue-by-chef-holley,Tip Of Your Tongue By Chef Holley,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tough-cookies,Tough Cookies,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,triangle-fuel-kitchen,Triangle Fuel Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,tuesday-foods,Tuesday Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,unique-dining-catering-ude-express,Unique Dining Catering - UDE Express,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,urban-crunch-meal,Urban Crunch Meal,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,valeo-meals,Valeo Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,valley-prep,Valley Prep,Plan prices public,,,,,,2026-11-26,no,no,https://www.valleyprep.net/lc-subscriptions,1.0
+preview,2026-12-27,local,vegan-chef-houston,Vegan Chef Houston,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,vegetable-and-butcher,Vegetable + Butcher,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,vibrant-meals,Vibrant Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,vip-club-foods,Vip Club Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,visionary-meals,Visionary Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,vitality-meals-seattle,Vitality Meals Seattle,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,weho-meal-prep,Weho Meal Prep,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,wellfed,WellFed,Plan prices public,,,,,,2026-11-26,no,no,https://bewellfed.net/shop-wSxcM/p/all-day-everyday,1.0
+preview,2026-12-27,local,wendy-simply-cooks,Wendy Simply Cooks,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,westerly-kitchen,Westerly Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,whats-cooking-ann-arbor,What's Cooking!,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,wholesome-eats-delivery,Wholesome Eats Delivery,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,wholesome-grub,Wholesome Grub (WG Meals),Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,wild-eats-atx,Wild Eats,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,wildflower-catering-houston,Wildflower Catering Houston,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,wintshmeals,Wintshmeals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,yedis-kitchen,Yedi’s Kitchen,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,yemeis-yummy-meals,Yemei’s Yummy Meals,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,your-chef-dre,Your Chef Dre (Dre Eats Meal Preps),Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,yummy-face-cooks,Yummy Face Cooks,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,zen-foods,Z.E.N. Foods,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,a-la-carte-nutrition,À La Carte Nutrition,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,a-la-minute,À La Minute,Not yet checked under v1.0,,,,,,,no,no,,
+preview,2026-12-27,local,a-table,À Table,Not yet checked under v1.0,,,,,,,no,no,,
