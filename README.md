@@ -31,6 +31,16 @@ Refreshed from the live public feeds on [mealprepfinder.com](https://mealprepfin
 - **Kaggle Dataset:** [auralogicinc/us-meal-delivery-true-cost-index](https://www.kaggle.com/datasets/auralogicinc/us-meal-delivery-true-cost-index)
 - **License:** CC BY 4.0 for data (`data/*`); MIT for code (`functions/*`). Attribution: `MealPrepFinder (https://mealprepfinder.com/)`.
 
+
+## Glama MCP Directory & Inspector
+
+[![MealPrepFinder MCP connector](https://glama.ai/mcp/connectors/com.mealprepfinder/true-cost-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mealprepfinder/true-cost-mcp)
+
+Try the MealPrepFinder True Cost Remote MCP server online via our [Glama Remote Connector listing](https://glama.ai/mcp/connectors/com.mealprepfinder/true-cost-mcp):
+
+- Browse all 6 read-only tools and check the connector's quality score
+- Test live tool calls in your browser using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
+- Verified on the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.mealprepfinder) (`com.mealprepfinder/true-cost-mcp`)
 ## Zero-Affiliate Independence
 
 MealPrepFinder uses **no affiliate links** and accepts no referral commissions for rankings or pricing coverage. Every price is dated and linked to a first-party public provider source, and shipping and mandatory fees are explicitly separated from advertised headline "from-prices." MealPrepFinder is operated by AuraLogic Inc., the team behind MealConductor (which is transparently badged as `"Our app"` / `is_own: true` in `data/apps.json`).
